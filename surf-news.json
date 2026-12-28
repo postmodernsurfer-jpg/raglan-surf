@@ -1,12 +1,12 @@
 {
-  "updated": "2026-12-27T22:06:57.602283+00:00",
+  "updated": "2026-12-28T02:19:33.606999+00:00",
   "stories": [
     {
       "source": "SURF NEWS",
-      "title": "Rocky Point Surf Report, Surf Forecast and Surf Cams",
-      "summary": "Rocky Point Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "title": "Waimea Bay Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Waimea Bay Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
       "date": "DEC 27, 2026",
-      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9tTVRRSmRJYlRHWF9iN2JEWkx2Q2FTS0UyTlFaTXZtSEFhTnV2NFZuYWdOeElfNXJlRnR4Mk1lYS1hVHlKX3RpdG1fWWZIUHppUzJDWi1CbDlnSUE0ZWFpMUpGY1pPV0V3UENvakJtQ0tJN2NPZGxOamoyOXN0UQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBfMmJyUld4SmlZM21xNlBhaGpaZ19nQ2FHcUdTbUdwYUtpbWtKOExGR3JUbzJmM2hPdjBoV2NzOW9uOFFWZUU5MHZoa0ZSdWtOaHRTdzJ2QVhZTDVyem9KZzllX0Npa3lIZFRrejdjM1BycXY4U0hjbkJ4N0c?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -35,14 +35,6 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Laniakea Surf Report, Surf Forecast and Surf Cams",
-      "summary": "Laniakea Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
-      "date": "DEC 27, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNDRJMXp1NUczRVBGcWdVT1lCTFZHcEFDREpHWXdsam1GaERGOXRfSHhqSHpkTFhKZy02UFdwbjExRjVQaGxueG00UDFpc1RhUVlHRGxxcWVOS2Z6VUxNa19JdEpITEE5d25hN19sQmdrS3l5blBiNm53?oc=5",
-      "category": "SURF NEWS"
-    },
-    {
-      "source": "SURF NEWS",
       "title": "Maui Surf Forecast for December 25, 2026",
       "summary": "Maui Surf Forecast for December 25, 2026 &nbsp;&nbsp; Maui Now",
       "date": "DEC 25, 2026",
@@ -51,10 +43,10 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Scripps Surf Report, Surf Forecast and Surf Cams",
-      "summary": "Scripps Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "title": "Laniakea Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Laniakea Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
       "date": "DEC 27, 2026",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ka0VLaGpiOWRHdnFSLUVLaEw1WHZHU0FHTGZ6TEd2bjNjNThsV0dfZ2VJZ3lqcWd6LWZGcjFOejFORFMxT3NIMHY4dFJLaDVwZXAxMU5CVVVRcHU2OFREUjVwZk5FWU85LWRqYVFkSVpnSnI0c1lXNg?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE9kNDRJMXp1NUczRVBGcWdVT1lCTFZHcEFDREpHWXdsam1GaERGOXRfSHhqSHpkTFhKZy02UFdwbjExRjVQaGxueG00UDFpc1RhUVlHRGxxcWVOS2Z6VUxNa19JdEpITEE5d25hN19sQmdrS3l5blBiNm53?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -67,10 +59,26 @@
     },
     {
       "source": "SURF NEWS",
+      "title": "Scripps Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Scripps Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "date": "DEC 27, 2026",
+      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTE5ka0VLaGpiOWRHdnFSLUVLaEw1WHZHU0FHTGZ6TEd2bjNjNThsV0dfZ2VJZ3lqcWd6LWZGcjFOejFORFMxT3NIMHY4dFJLaDVwZXAxMU5CVVVRcHU2OFREUjVwZk5FWU85LWRqYVFkSVpnSnI0c1lXNg?oc=5",
+      "category": "SURF NEWS"
+    },
+    {
+      "source": "SURF NEWS",
       "title": "Crystal Cove Surf Report, Surf Forecast and Surf Cam",
       "summary": "Crystal Cove Surf Report, Surf Forecast and Surf Cam &nbsp;&nbsp; Surfline",
       "date": "DEC 27, 2026",
       "url": "https://news.google.com/rss/articles/CBMif0FVX3lxTE9GSHdDLTA5cEU2b2xpX285Y2Jsc1hsQ1JLcHBHaEU0TFlqOC1mSl85aEJudFV6d052SmlyS0dBRjRFQWZoRjB3RWVUNnRrMVlwZW1NbFlEdmxoUUMwZi1lbTZzdnVWZlRtbE9ESVZ4S0lnTmRXMVl0WWh2d3ZFVDg?oc=5",
+      "category": "SURF NEWS"
+    },
+    {
+      "source": "SURF NEWS",
+      "title": "El Porto Surf Report, Surf Forecast and Surf Cams",
+      "summary": "El Porto Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "date": "DEC 28, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3NkJVRW8ySjVtVm1HVDRHUlN4ckc1Y3ZVN1lSVHA5NVdrcVdzV0tCZG9jRlBMSTk5N3c4ZmlpYjlkUEZLa1V3X1c3MkQ4aEtzTXktMnNYLWNzbTJ5ZVlGRHZraHhOYi1qX2VsMzJNNmh1WURzS0NjRDhB?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -91,10 +99,10 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "The Wedge Surf Report, Surf Forecast and Surf Cams",
-      "summary": "The Wedge Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "title": "Old Man's at Tourmaline Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Old Man's at Tourmaline Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
       "date": "DEC 26, 2026",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5IZnRSVzdWb0VEdWxiZjZUNm5ia1JlSmI4R3V6VmJuZG9LejBvNm5IN2NEUWYxelFsZlFZS2lGaFQ2eU9UQVd0bzlLVmpGN09ZcGNHUWtCTkVaLXR0Tzc0a2ZDNjNjb2prVzRZbE1iaHMxVWhXYmNMYXVKZw?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzJoYzJlemZEOWt0UFlRY19hQVN1Y2tsU0FrcmdBSTl6ejloYnk0bFNkdnExa1Y1N0tCdm5sODROc05xajZGSVRwRjVieEhfaWI0MDYxX2tscEdISjZqNXVvcXRKbjVjZ2NMNVFQa21mV0RudGVuUXZRUndINlhoRGhTcHphUDVLcGxQUHRB?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -104,6 +112,14 @@
       "date": "DEC 25, 2026",
       "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBGLVNlSTg0emZqcmF0ay1wODRBT1pBY2M1MXgxeWIzNEcwdkhHajROeUNoTlpRNE9lUllicXdwQ2dEY28zTHlzcnZtME4wR2NWOVlCWWlVOFJtWXU2aHp0SWZ2SGlzRl80aHNaTjAtemtGdzRabWVuSlJqSnRxZw?oc=5",
       "category": "OCEAN & WEATHER"
+    },
+    {
+      "source": "SURF NEWS",
+      "title": "Torrey Pines State Beach Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Torrey Pines State Beach Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "date": "DEC 26, 2026",
+      "url": "https://news.google.com/rss/articles/CBMijwFBVV95cUxPcVNpcVlvVDQwNUpFbmNwUWZHSnhJWlEwbEpfc1dwQU9vMjM1bE5sYlFvd0J3QUc3aVFpMnhMOGhyNnlLRGw3cDI1YzJhdDJHM1VVd1FTbnJhd2laNENjX0ZEei1SbTVMTUIxbHRoT01YZ0Nyb2lXa1Q4UkFUN1VZTW5RNml1cFpNbUlhVjYtaw?oc=5",
+      "category": "SURF NEWS"
     },
     {
       "source": "SURF NEWS",
@@ -123,18 +139,10 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Old Man's at Tourmaline Surf Report, Surf Forecast and Surf Cams",
-      "summary": "Old Man's at Tourmaline Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "title": "Mondos Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Mondos Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
       "date": "DEC 25, 2026",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxNbzJoYzJlemZEOWt0UFlRY19hQVN1Y2tsU0FrcmdBSTl6ejloYnk0bFNkdnExa1Y1N0tCdm5sODROc05xajZGSVRwRjVieEhfaWI0MDYxX2tscEdISjZqNXVvcXRKbjVjZ2NMNVFQa21mV0RudGVuUXZRUndINlhoRGhTcHphUDVLcGxQUHRB?oc=5",
-      "category": "SURF NEWS"
-    },
-    {
-      "source": "SURF NEWS",
-      "title": "Swami's Surf Report, Surf Forecast and Surf Cams",
-      "summary": "Swami's Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
-      "date": "DEC 26, 2026",
-      "url": "https://news.google.com/rss/articles/CBMieEFVX3lxTFBaZ3ZQaWZOYjdRYkZqVlRPdlNkaGRoUUtZNE93Y0RwOTNydVBpQ3gtQml4QXBIWHVIc1JGUnByakFrcmFjT2Z0Z1AwZ1d6cG5kNnpHUE1uRERsa0N6dXc1RnRWa0FiQW9lSUQycUs2NnJBbUU1Z2VPeQ?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMid0FVX3lxTE8zcWgtTG1nWVctMTJFOWtiUjNFaWdSY1BDTGYzaFhNNmMxQmgyZzZzdFhHTVYxR0lBQ0dySURUdzNxeGJwRzhEb01QajNYVGQtOVdRR0s1QTltWkV1WHR3eE1tTEN6d0VMN0VPallXS0RTVjdHR3gw?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -163,10 +171,10 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "El Porto Surf Report, Surf Forecast and Surf Cams",
-      "summary": "El Porto Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
-      "date": "DEC 26, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTFB3NkJVRW8ySjVtVm1HVDRHUlN4ckc1Y3ZVN1lSVHA5NVdrcVdzV0tCZG9jRlBMSTk5N3c4ZmlpYjlkUEZLa1V3X1c3MkQ4aEtzTXktMnNYLWNzbTJ5ZVlGRHZraHhOYi1qX2VsMzJNNmh1WURzS0NjRDhB?oc=5",
+      "title": "Shell Beach Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Shell Beach Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "date": "DEC 25, 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTE9xakdyRS13YjRkbWY5NVU0MS1Xb1dzR3JoTVRjOWphNGtROThDeUY4UTFsYmp2cDNKSmFyUFhOQUdXTkUxMUFuTFBCc2kza3hpOWVhQ0lzd0NUYldCcjFsekttc2Q2MERoYVdXNVVla3ladlRLV0EzdWU2NHEzUQ?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -187,10 +195,10 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Capitola Surf Report, Surf Forecast and Surf Cams",
-      "summary": "Capitola Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
-      "date": "DEC 25, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1YZ1VzN2FXc3c4c0M5UnVaNlZENVZZeU5nTVk4TXZMSFgxRlItMjhydDNXaDgteFEwZWs3VUt5bmlkWVpMNE9DMDRkcExDUDZHWm9xakN6WWZyVzdCbXdBc3VVR0JGMERmYWlwRTR1cG9mMmhHZXppMjVB?oc=5",
+      "title": "Pleasure Point Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Pleasure Point Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "date": "DEC 26, 2026",
+      "url": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNbDQtRTlYc1F3cmt5Y1FtVklnU2t4c1NUZHBZaHEzcXJTR0hrMl9fVWQyamxacnFNWjhxLU9fNG1tNlVscEgxSHpsRy0ta0IzbHVfYWhvem9rRDZvMFFENE5Rdng1cXExZldVWllZQ3cxNnlmaFNKVnR3a2RsdllLM2tR?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -199,6 +207,14 @@
       "summary": "Privates Surf Report, Surf Forecast and Surf Cam &nbsp;&nbsp; Surfline",
       "date": "DEC 25, 2026",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5NbTNwaFZqSUQ0cXRVY19MOU1RYU5Uek94V3ZNd19WQ1hyQnZGN043MUFwSmZCODhiR0FlaHdHaUNiRGtwdkJkd1hDRXNobGNjTUc3bW84LXNEYkNzNW9XR1lkVEJWOVphdVhDUzRjd3dEZHRGTG1PQTVn?oc=5",
+      "category": "SURF NEWS"
+    },
+    {
+      "source": "SURF NEWS",
+      "title": "Long Branch Surf Report, Surf Forecast and Surf Cams",
+      "summary": "Long Branch Surf Report, Surf Forecast and Surf Cams &nbsp;&nbsp; Surfline",
+      "date": "DEC 25, 2026",
+      "url": "https://news.google.com/rss/articles/CBMifkFVX3lxTFBicVFCVlRPTmVZRlM1MW1kV3lPa2NvRlN2YUt2RlFaRGpLaFFvRFpFM0lQUjFGTTZMOGVXVmRvaWJzTmJ4NFRRei1RdjRMd1Q5WlJBck5uN252M2xPNEpSQ3QtZEFyQWpHeVNzSE9rZHB2dWhWUkJIRWJucjJzQQ?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -275,11 +291,11 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Dangerous waves up to 16 feet threaten Southern California beaches",
-      "summary": "Dangerous waves up to 16 feet threaten Southern California beaches &nbsp;&nbsp; USA Today",
-      "date": "DEC 26, 2026",
-      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdVg1Vkpsd0dSc3R0WFowbkQ0TDBUNlJiS3FNcW5SZ2t5dll1YU1JMnoxUjdobFNNS3doM25LNTVHLVhLT1Y5dGstTkhQY3JQQUg3V0w2MVJ1dUFLLU03bFQ5NjhIdm1UMV9PQjU2Q0RGMUYxWEs1Q005dUlYLUktb1RmR1dDOF91UUh0YjN2Q0Y4TWxLN1RBM2xvdS15eWg5ZGpwRHZONFlrYk5jYWJtMjJsRGZVdWd4RFE0cDdlOEFaTm9qVThWR29ndHp5SjBodEtZcTdKc0c3am4tQk44Sw?oc=5",
-      "category": "SWELL & WAVES"
+      "title": "Maui Surf Forecast for December 13, 2026",
+      "summary": "Maui Surf Forecast for December 13, 2026 &nbsp;&nbsp; Maui Now",
+      "date": "DEC 13, 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56Wm11UE9aX29JMEUtOXhqMV9FX2hCeFM3am12VmVTTklYNW0tNFVJaG5kSy14YzhQVVdoOWY3dzk4VkFFR1Y0NWpXUy1SODUyQ3h5NXRlb25Rb3BLekpYeW0zOHhHT2pPTFplaDlucnU4d05WY2poTzBYNA?oc=5",
+      "category": "SURF NEWS"
     },
     {
       "source": "SURF NEWS",
@@ -291,11 +307,11 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Maui Surf Forecast for December 13, 2026",
-      "summary": "Maui Surf Forecast for December 13, 2026 &nbsp;&nbsp; Maui Now",
-      "date": "DEC 13, 2026",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE56Wm11UE9aX29JMEUtOXhqMV9FX2hCeFM3am12VmVTTklYNW0tNFVJaG5kSy14YzhQVVdoOWY3dzk4VkFFR1Y0NWpXUy1SODUyQ3h5NXRlb25Rb3BLekpYeW0zOHhHT2pPTFplaDlucnU4d05WY2poTzBYNA?oc=5",
-      "category": "SURF NEWS"
+      "title": "Dangerous waves up to 16 feet threaten Southern California beaches",
+      "summary": "Dangerous waves up to 16 feet threaten Southern California beaches &nbsp;&nbsp; USA Today",
+      "date": "DEC 26, 2026",
+      "url": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPdVg1Vkpsd0dSc3R0WFowbkQ0TDBUNlJiS3FNcW5SZ2t5dll1YU1JMnoxUjdobFNNS3doM25LNTVHLVhLT1Y5dGstTkhQY3JQQUg3V0w2MVJ1dUFLLU03bFQ5NjhIdm1UMV9PQjU2Q0RGMUYxWEs1Q005dUlYLUktb1RmR1dDOF91UUh0YjN2Q0Y4TWxLN1RBM2xvdS15eWg5ZGpwRHZONFlrYk5jYWJtMjJsRGZVdWd4RFE0cDdlOEFaTm9qVThWR29ndHp5SjBodEtZcTdKc0c3am4tQk44Sw?oc=5",
+      "category": "SWELL & WAVES"
     },
     {
       "source": "SURF NEWS",
@@ -315,10 +331,18 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Hawaii County Surf Forecast for December 12, 2026",
-      "summary": "Hawaii County Surf Forecast for December 12, 2026 &nbsp;&nbsp; Big Island Now",
+      "title": "Kauai Surf Forecast for December 12, 2026",
+      "summary": "Kauai Surf Forecast for December 12, 2026 &nbsp;&nbsp; Kauai Now",
       "date": "DEC 12, 2026",
-      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxQRE1CZk9hUVVPaE9aOUFOTW5kaFRyS2JocElKYkVtY1NuMzVESTR1NWE4ZFlMY3lqZ1JScEt2YkxQejhSSmMyTGh5YXA5ZnRnUnVqbWtUOU9kak4yODJwdDh0Y040dWRfRlcxZVgzd2EtdnpMSnQzM2xnX0FESDZKMExpc3VhRW1uZlFsTmV3?oc=5",
+      "url": "https://news.google.com/rss/articles/CBMigwFBVV95cUxQSTNncGVNSHNIVllMelg2TjJKbWxqeEF6S3Zrbmxsblg2eTNHenc1ek5DekhxY2ZpdFJoQmQ2dWt1RmoyUU80ZUozZGZDS0tBM3N3d21TUW0tYklOaS1EQ29peTZXVWhieDR0VjRjN3l2Q1RmS3FHS0wtenBXTnV0Mzk5Zw?oc=5",
+      "category": "SURF NEWS"
+    },
+    {
+      "source": "SURF NEWS",
+      "title": "Hawaii County Surf Forecast for December 11, 2026",
+      "summary": "Hawaii County Surf Forecast for December 11, 2026 &nbsp;&nbsp; Big Island Now",
+      "date": "DEC 10, 2026",
+      "url": "https://news.google.com/rss/articles/CBMijgFBVV95cUxPYW1weXV3WWJ3U0dia3VwRm95YThiWEdaSWpkNm5zaWtnbEZQcHpBSTd2T2pBRllCOFZmRXVwV1lFWTRHbm9nOWR2Z19zTXNXZkVDeEhDaUFLZXNBaGpBejUyTTdCcE1pb044TFlEMl9lcmMtRWhzeThOMnVXTm5tOFVIakVCOVhtM2xCM0R3?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -339,18 +363,18 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Maui Surf Forecast for December 09, 2026",
-      "summary": "Maui Surf Forecast for December 09, 2026 &nbsp;&nbsp; Maui Now",
-      "date": "DEC 09, 2026",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qQ2Y4UTVHZEduZGc2TG96czhfd1dQMFZqeXhVb3ZYcWg0UTZiNXVFOVlhbHVicjlHZ1hXaGtrMzExRHhpQ1Y1b3pWdEc0bGtwOVhXUW1GMTgxVXdLZnluQUhOZnFSSVRUUTVjQ0ZzRTl5V0h3ZmEwb0dHVQ?oc=5",
-      "category": "SURF NEWS"
-    },
-    {
-      "source": "SURF NEWS",
       "title": "Surf Beach Surf Report, Surf Forecast and Surf Cam",
       "summary": "Surf Beach Surf Report, Surf Forecast and Surf Cam &nbsp;&nbsp; Surfline",
       "date": "OCT 30, 2026",
       "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9OZlA3Vkp3dzNZaWFQNkxmT21UMExmYy1tMkNIeWZGa2d5WmV2OVFjeUFJbFJmeVVmNEVSbUo4TExfeE9xRmhhekRhendaSWNtZFlsZ2VPNlhuWEJsWVpMQXl5dmlZNzZSSUtkbWVwMzRGWElMT0xrOWF3bm4?oc=5",
+      "category": "SURF NEWS"
+    },
+    {
+      "source": "SURF NEWS",
+      "title": "Maui Surf Forecast for December 09, 2026",
+      "summary": "Maui Surf Forecast for December 09, 2026 &nbsp;&nbsp; Maui Now",
+      "date": "DEC 09, 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE5qQ2Y4UTVHZEduZGc2TG96czhfd1dQMFZqeXhVb3ZYcWg0UTZiNXVFOVlhbHVicjlHZ1hXaGtrMzExRHhpQ1Y1b3pWdEc0bGtwOVhXUW1GMTgxVXdLZnluQUhOZnFSSVRUUTVjQ0ZzRTl5V0h3ZmEwb0dHVQ?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -387,18 +411,18 @@
     },
     {
       "source": "SURF NEWS",
-      "title": "Maui Surf Forecast for December 03, 2026",
-      "summary": "Maui Surf Forecast for December 03, 2026 &nbsp;&nbsp; Maui Now",
-      "date": "DEC 03, 2026",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzbE5od1BxT2ZvbXY2UndMVmF2Y2JlcThtdUNvLXRCQ1ExMG5DMzBGejFybjBpSkhRUlp6NGlHeGMyeXZoTFk2Wkstc2JpajN3dzduX21lVS1VTjJOOGxoM1dFdUtxNkZOWmhSUWQwQnFBcFR3TFdLQVhkUQ?oc=5",
-      "category": "SURF NEWS"
-    },
-    {
-      "source": "SURF NEWS",
       "title": "Maui Surf Forecast for October 20, 2026",
       "summary": "Maui Surf Forecast for October 20, 2026 &nbsp;&nbsp; Maui Now",
       "date": "OCT 20, 2026",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE4wY3gyM0FkRTZ5aTJkOUhHRmM0RGRtWXlnRGppbTZUdThqeWtKYXBIX2RYUjBRTGlBcklFOUw3UHhmd3ZpNFl5YnZnbkhJaTZGSHAwb0xfQS1paU9nSGV2Qnh2MnhjRG1pTjdKY2lGOTNzX0lvT19kazZ3?oc=5",
+      "category": "SURF NEWS"
+    },
+    {
+      "source": "SURF NEWS",
+      "title": "Maui Surf Forecast for December 03, 2026",
+      "summary": "Maui Surf Forecast for December 03, 2026 &nbsp;&nbsp; Maui Now",
+      "date": "DEC 03, 2026",
+      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFBzbE5od1BxT2ZvbXY2UndMVmF2Y2JlcThtdUNvLXRCQ1ExMG5DMzBGejFybjBpSkhRUlp6NGlHeGMyeXZoTFk2Wkstc2JpajN3dzduX21lVS1VTjJOOGxoM1dFdUtxNkZOWmhSUWQwQnFBcFR3TFdLQVhkUQ?oc=5",
       "category": "SURF NEWS"
     },
     {
@@ -615,30 +639,6 @@
       "summary": "Maui Surf Forecast for October 18, 2026 &nbsp;&nbsp; Maui Now",
       "date": "OCT 18, 2026",
       "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE1GVUdESHVBamp2ZklUYzZVek82MFlIZlVQY2JRbHNFS0lNZlFFVDlvWWNNc09iTlhDZUdhT1NQOTlnZUFsRk9IclA3YjlzSjJRQ1ZJYm43d1oxSlFJYWdMU0ZxZzJQSzVSdFlLQkhXakJKeWpCbmc3bmFn?oc=5",
-      "category": "SURF NEWS"
-    },
-    {
-      "source": "SURF NEWS",
-      "title": "Maui Surf Forecast for November 21, 2026",
-      "summary": "Maui Surf Forecast for November 21, 2026 &nbsp;&nbsp; Maui Now",
-      "date": "NOV 21, 2026",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTFA3U3J5a3M0MXJ6anEzRkhSQjl5YkZhc052Q1ZoNlFRUmYwUnM5a0t3STV3N0FTN1N0YkZlWmFnMUlKVC1Qb3psVHJWc3VpNy1UVUV6eWJLbTl3QXhpWWtFNnNPdmxHbUQyREVEajdMNFlxdk9FaW10VTVpMA?oc=5",
-      "category": "SURF NEWS"
-    },
-    {
-      "source": "SURF NEWS",
-      "title": "Maui Surf Forecast for November 02, 2026",
-      "summary": "Maui Surf Forecast for November 02, 2026 &nbsp;&nbsp; Maui Now",
-      "date": "NOV 02, 2026",
-      "url": "https://news.google.com/rss/articles/CBMie0FVX3lxTE81bkdaSnNqOHdSakNxWlRHYktSYUxPVXBJek5jSTlYTV9zUXN4MDM1SGJEM005eXp0VEEtZ0FZc0dEbFdaTVlyeDd6d3BZNkV3X21JTjhIcEdhRFVuWHdVVVRfOGFoUEk4TFZ4YkR5S25EWEdEUzJLYnlROA?oc=5",
-      "category": "SURF NEWS"
-    },
-    {
-      "source": "SURF NEWS",
-      "title": "Maui Surf Forecast for October 28, 2026",
-      "summary": "Maui Surf Forecast for October 28, 2026 &nbsp;&nbsp; Maui Now",
-      "date": "OCT 28, 2026",
-      "url": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5XcUtXc0hWMkdMT0hsVEtkTDR5Y1YtZVVsUFlIc2Q0RTlfbnRUWGhKN1h6UG1wb3hJR0xxMEQ1Tmp1QXNOY1piNDBNaG5abVBtQUdmWUFmNWJvbjZ3OGNwZFVteHRpN0YwOVJLMXBLVzVBbEg1ZFpLX3FR?oc=5",
       "category": "SURF NEWS"
     }
   ]
