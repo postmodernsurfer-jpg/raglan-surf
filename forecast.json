@@ -1,101 +1,47 @@
 {
-  "updated_utc": "2026-12-28T21:11:08.951042+00:00",
+  "updated_utc": "2026-12-29T03:44:10.822861+00:00",
   "rows": [
-    {
-      "time": "2026-12-29T11:00",
-      "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 20,
-      "wind_dir": "W",
-      "tide_pct": 40,
-      "face": "🤯"
-    },
-    {
-      "time": "2026-12-29T12:00",
-      "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 19,
-      "wind_dir": "W",
-      "tide_pct": 66,
-      "face": "🤯"
-    },
-    {
-      "time": "2026-12-29T13:00",
-      "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 12,
-      "wind_dir": "W",
-      "tide_pct": 87,
-      "face": "🤯"
-    },
-    {
-      "time": "2026-12-29T14:00",
-      "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 12,
-      "wind_dir": "W",
-      "tide_pct": 99,
-      "face": "🙂"
-    },
-    {
-      "time": "2026-12-29T15:00",
-      "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 7,
-      "wind_dir": "W",
-      "tide_pct": 100,
-      "face": "🙂"
-    },
-    {
-      "time": "2026-12-29T16:00",
-      "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 10,
-      "wind_dir": "NW",
-      "tide_pct": 89,
-      "face": "🙂"
-    },
     {
       "time": "2026-12-29T17:00",
       "wave_ft": 3,
       "period": 8,
-      "wind_kmh": 11,
+      "wind_kmh": 14,
       "wind_dir": "NW",
-      "tide_pct": 69,
-      "face": "🙂"
+      "tide_pct": 76,
+      "face": "🤯"
     },
     {
       "time": "2026-12-29T18:00",
       "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 22,
+      "period": 7,
+      "wind_kmh": 20,
       "wind_dir": "NW",
-      "tide_pct": 45,
+      "tide_pct": 49,
       "face": "🤯"
     },
     {
       "time": "2026-12-29T19:00",
       "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 21,
+      "period": 7,
+      "wind_kmh": 19,
       "wind_dir": "NW",
-      "tide_pct": 22,
+      "tide_pct": 24,
       "face": "🤯"
     },
     {
       "time": "2026-12-29T20:00",
       "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 20,
-      "wind_dir": "NW",
+      "period": 7,
+      "wind_kmh": 18,
+      "wind_dir": "W",
       "tide_pct": 8,
       "face": "🤯"
     },
     {
       "time": "2026-12-29T21:00",
-      "wave_ft": 3,
-      "period": 8,
-      "wind_kmh": 16,
+      "wave_ft": 4,
+      "period": 7,
+      "wind_kmh": 12,
       "wind_dir": "W",
       "tide_pct": 8,
       "face": "🤯"
@@ -104,10 +50,64 @@
       "time": "2026-12-29T22:00",
       "wave_ft": 4,
       "period": 7,
-      "wind_kmh": 12,
-      "wind_dir": "W",
+      "wind_kmh": 8,
+      "wind_dir": "SW",
       "tide_pct": 8,
-      "face": "🤯"
+      "face": "🙂"
+    },
+    {
+      "time": "2026-12-29T23:00",
+      "wave_ft": 4,
+      "period": 7,
+      "wind_kmh": 7,
+      "wind_dir": "SW",
+      "tide_pct": 29,
+      "face": "🙂"
+    },
+    {
+      "time": "2026-12-30T00:00",
+      "wave_ft": 4,
+      "period": 8,
+      "wind_kmh": 6,
+      "wind_dir": "SW",
+      "tide_pct": 53,
+      "face": "🙂"
+    },
+    {
+      "time": "2026-12-30T01:00",
+      "wave_ft": 4,
+      "period": 8,
+      "wind_kmh": 6,
+      "wind_dir": "SW",
+      "tide_pct": 76,
+      "face": "🙂"
+    },
+    {
+      "time": "2026-12-30T02:00",
+      "wave_ft": 3,
+      "period": 8,
+      "wind_kmh": 5,
+      "wind_dir": "SW",
+      "tide_pct": 93,
+      "face": "🙂"
+    },
+    {
+      "time": "2026-12-30T03:00",
+      "wave_ft": 3,
+      "period": 8,
+      "wind_kmh": 5,
+      "wind_dir": "SW",
+      "tide_pct": 100,
+      "face": "🙂"
+    },
+    {
+      "time": "2026-12-30T04:00",
+      "wave_ft": 3,
+      "period": 8,
+      "wind_kmh": 4,
+      "wind_dir": "SW",
+      "tide_pct": 95,
+      "face": "🙂"
     }
   ]
 }
